@@ -1,0 +1,319 @@
+body {
+    background-color: #F8F3E0;
+    font-family: 'Figtree';
+    margin: unset !important;
+}
+
+.main-nav {
+    margin: 20px;
+    justify-content: center;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+}
+
+.main-nav ul {
+ list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.main-nav li {
+    margin-right: 50px;
+    font-family: 'Figtree';
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.main-nav a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 20px;
+  transition: color 0.3s ease;
+  color: #e33222;
+  text-align: center;
+}
+
+.main-nav a:hover {
+  color: #0054ad;
+}
+
+.content-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+
+.bg-image1 {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 200px;
+    z-index: -1;
+    height: 60vh;
+}
+
+.bg-image2 {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    top: 150px;
+    z-index: -1;
+    height: 65vh;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.large {
+    font-size: 100px;
+}
+
+.homepage-span {
+  color: #e33222;
+  font-weight: 500;
+  font-family: 'Vina Sans';
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.center {
+    justify-content: center;
+}
+
+.left {
+    justify-content: left;
+}
+
+.bottom {
+    align-items: end;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.align-left {
+    align-items: left;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.text-white {
+    color: white;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.footer {
+    float: bottom;
+    background-color: red;
+    font-family: 'Vina Sans';
+}
+
+.text-bold {
+    font-weight: 400;
+}
+
+.pos-rel {
+    position: relative;
+}
+
+.pos-abs {
+    position: absolute;
+}
+
+.gallery-nav {
+    justify-content: left;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+
+.gallery-nav :hover {
+    color: #e33222;
+}
+
+.no-underline {
+    text-decoration: 0;
+    color: white;
+}
+
+.round-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #0054ad;
+    border: none;
+    font-size: 24px;
+    color: white;
+    font-family: 'Figtree';
+    font-weight: 100px;
+    margin-top: 12px;
+}
+
+.yellow-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FAA41B;
+    border: none;
+    font-size: 24px;
+    color: white;
+    font-family: 'Figtree';
+    font-weight: 100px;
+    margin-top: 12px;
+}
+
+.home-btn {
+    font-family: 'Figtree';
+    color: #0054ad;
+    margin-left: 10px;
+    font-size: 20px;
+}
+
+.home-yellow {
+    font-family: 'Figtree';
+    color: #FAA41B;
+    margin-left: 10px;
+    font-size: 20px;
+}
+
+.gallery-about {
+  font-weight: 500;
+  font-size: 150px;
+  font-family: 'Vina Sans';
+  margin-top: 130px;
+  margin-bottom: 250px;
+  animation: slideDown 1.2s ease-out forwards;
+}
+
+@keyframes slideDown {
+ from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(20px);
+    opacity: 1;
+}
+}
+
+.shoes {
+    justify-content: left;
+    height: 100%;
+    width: 100%;
+    max-width: 50vw;
+}
+
+.content-col {
+    width: 50%;
+}
+
+.blue-text {
+    color:#0054ad;
+}
+
+.red-text {
+    color: #e33222;
+}
+
+.yellow-text{
+    color: #FAA41B;
+}
+
+.bg-blue {
+    background-color: #0054ad;
+}
+
+.bg-yellow {
+    background-color: #FAA41B;
+}
+
+.bg-red {
+    background-color: #e33222;
+}
+
+.m-5 {
+    padding: 50px;
+}
+
+.m-50 {
+    margin-left: 50px;
+}
+
+.img-450 {
+    height: 450px;
+}
+
+.h-500 {
+    height: 500px;
+}
+
+.h-600 {
+    height: 600px;
+}
+
+.h-550 {
+    height: 550px;
+}
+
+.text-20 {
+    font-size: 20px;
+}
+
+.img-full {
+    width: 100%;
+}
+
+.img-raph {
+    height: 700px;
+}
+
+.pt-10 {
+    margin-top: 100px;
+}
+
+.mb-100 {
+    margin-bottom: 100px;
+}
+
+.w-500 {
+    font-weight: 500;
+}
+
+.about-head {
+    font-size: 100px;
+}
+
+.head-font {
+    font-family: 'Vina Sans';
+}
